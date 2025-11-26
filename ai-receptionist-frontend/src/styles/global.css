@@ -1,0 +1,47 @@
+/* 🧠 Tailwind base imports */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌙 DaisyUI Dracula theme override (optional tweak) */
+:root {
+  --rounded-box: 1rem;
+  --rounded-btn: 0.5rem;
+  --btn-text-case: none;
+}
+
+/* 🪞 Global resets */
+html,
+body {
+  @apply bg-base-200 text-base-content font-sans;
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #0b132b;
+}
+
+.hero {
+  min-height: 100vh;
+  width: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-bold;
+}
+
+/* ✨ Optional fade animation for global transitions */
+.fade-in {
+  @apply opacity-0 animate-[fadeIn_0.6s_ease-out_forwards];
+}
+
+/* Optional: glow effect for buttons or logo */
+.btn-glow {
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.6);
+
+}
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}

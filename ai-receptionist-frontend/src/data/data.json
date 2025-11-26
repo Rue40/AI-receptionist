@@ -1,0 +1,40 @@
+{
+  "main": {
+    "headline": "Never miss a lead again, let AI answer your calls 24/7.",
+    "subheadline": "Trusted by 600+ businesses in Kenya."
+  },
+  "testimonials": [
+    {
+      "name": "Ellie Lott",
+      "role": "SnapADU",
+      "title": "No lead goes to voicemail!",
+      "quote": "Our AI agent helps potential clients get immediate answers about our services and costs, screens out unqualified leads, and gathers key details — so our team can focus on productive follow-ups with high-intent leads. It’s like having an always-on teammate that never misses an opportunity."
+    },
+    {
+      "name": "Kenneth Griffin",
+      "role": "CEO, JustSayHello.com",
+      "title": "We're saving $200K in the first year with an AI agent.",
+      "quote": "JustCall's AI Voice Agent has been a transformative addition to our operations. It handles every inbound call with empathy — making every caller feel heard and supported. This has helped us move to 24/7 availability without adding staff, saving us over $200K in the first year alone. For us, AIVA isn’t just a tool — it's a partner in our mission."
+    },
+    {
+      "name": "Joshua Padilla",
+      "role": "Solar Industry Professional",
+      "title": "80% of our inbound calls are now resolved by AI!",
+      "quote": "We never miss a call now, and our AI agent handles about 75-80% without needing a human. Our team spends less time on repetitive tasks and more time supporting clients where it really matters. We're faster, more efficient, and more focused than ever."
+    },
+    {
+      "name": "Kennedy Tartaglia",
+      "role": "Dental Assisting Academy",
+      "title": "Instant support with AI agent.",
+      "quote": "AI Voice Agent instantly handles our most common questions and even manages critical scenarios with automatic emergency transfers. This ensures our clients always receive immediate, expert support."
+    }
+  ],
+  "solutions": [
+    "Sales",
+    "Customer Support",
+    "Customer Success",
+    "Lead Generation",
+    "Real Estate",
+    "Healthcare"
+  ]
+}
